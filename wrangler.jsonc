@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sports-gallery",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "./public", "binding": "ASSETS" },
+  // The database is created on the first deploy.
+  "d1_databases": [{ "binding": "DB", "database_name": "sports-gallery" }]
+  // Secret to set once: ADMIN_PASSWORD (at least 8 characters).
+}
